@@ -38,20 +38,21 @@ export function NameRoll({ names, presentIds }: Props) {
 const styles = StyleSheet.create({
   stage: {
     flex: 1,
+    flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
   },
   letter: {
-    position: "absolute",
     color: rollTheme.gold,
-    fontSize: 280,
+    fontSize: 200,
     fontWeight: "800",
-    lineHeight: 300,
-    letterSpacing: -8,
+    lineHeight: 210,
+    letterSpacing: -6,
+    marginRight: -36,
   },
   scroll: {
-    width: 168,
-    marginLeft: 92,
+    width: 156,
+    marginLeft: 0,
     backgroundColor: rollTheme.paper,
     borderRadius: 8,
     paddingVertical: 8,
