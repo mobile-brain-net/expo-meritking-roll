@@ -3,12 +3,14 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 
 import { RollHome } from "./RollHome";
 import { RollList } from "./RollList";
+import { RollPage } from "./RollPage";
 import { rollTheme } from "./theme";
 import { RollNameProvider } from "./useRollName";
 
 export type RollParamList = {
   RollHome: undefined;
   RollList: undefined;
+  RollPage: undefined;
 };
 
 const Stack = createNativeStackNavigator<RollParamList>();
@@ -39,6 +41,7 @@ export function RollStack() {
         >
           <Stack.Screen name="RollHome" component={RollHome} />
           <Stack.Screen name="RollList" component={RollList} />
+          <Stack.Screen name="RollPage" component={RollPage} />
         </Stack.Navigator>
       </NavigationContainer>
     </RollNameProvider>

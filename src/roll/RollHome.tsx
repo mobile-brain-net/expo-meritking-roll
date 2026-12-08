@@ -52,6 +52,14 @@ export function RollHome({ navigation }: Props) {
         >
           <Text style={styles.clearLabel}>Clear the last mark</Text>
         </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Open the roll"
+          onPress={() => navigation.navigate("RollPage")}
+          style={({ pressed }) => [styles.page, pressed && styles.pressed]}
+        >
+          <Text style={styles.pageLabel}>Open the roll</Text>
+        </Pressable>
       </View>
     </View>
   );
@@ -119,6 +127,20 @@ const styles = StyleSheet.create({
   },
   clearLabel: {
     color: rollTheme.ink,
+    fontSize: 17,
+    fontWeight: "800",
+  },
+  page: {
+    backgroundColor: rollTheme.field,
+    borderRadius: 14,
+    minHeight: 52,
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1.5,
+    borderColor: rollTheme.gold,
+  },
+  pageLabel: {
+    color: rollTheme.gold,
     fontSize: 17,
     fontWeight: "800",
   },
