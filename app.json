@@ -36,6 +36,11 @@
         "android.permission.READ_MEDIA_VIDEO",
         "android.permission.REQUEST_INSTALL_PACKAGES"
       ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8a2ccafd-a4d9-4788-98e0-b58d26ebdc2e"
+      }
     }
   }
 }
