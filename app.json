@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Meritking roll",
+    "slug": "expo-meritking-roll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "backgroundColor": "#280002",
+    "userInterfaceStyle": "dark",
+    "owner": "atothemb",
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "android": {
+      "package": "app.nameroll.mark.m6r2qa",
+      "versionCode": 1,
+      "backgroundColor": "#280002",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#280002"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.VIBRATE"
+      ],
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.REQUEST_INSTALL_PACKAGES"
+      ]
+    }
+  }
+}
